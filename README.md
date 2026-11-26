@@ -8,4 +8,4 @@
 ## Phase 1: Reproducing the Domain Join Error
 Attempting to join `DesktopOne` to `ITDigital.org` fails because the client cannot locate the Domain Controller over DNS.
 
-![Domain Join Error]
+![Domain Join Error] (Lab%20error%201%20pic.JPG)
