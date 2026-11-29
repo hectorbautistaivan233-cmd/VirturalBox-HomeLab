@@ -26,12 +26,16 @@ Attempting to join `DesktopOne` to `ITDigital.org` fails because DesktopOne cann
 
 
 
-### B. Network Adjustments and Packet Loss
+### b. Network Adjustments and Packet Loss
 - Even after adjusting the initial network settings, the VMs are still experiencing packet loss.
 - By default, VirtualBox sets adapters to **NAT**, placing each machine on its own isolated subnet.
 - Each VM also runs a host-based firewall configured to block inbound traffic depending on its network profile (Public or Private).
--
-- <img width="894" height="685" alt="Networking Adjustment still no reachable host 1" src="https://github.com/user-attachments/assets/8252fb84-aa94-4c5d-89f1-2b6e9fbf5c04" /><img width="777" height="895" alt="Networking Adjustment still no reachble host 2 win10" src="https://github.com/user-attachments/assets/b436ccb5-c491-45ce-b57e-05a277cfd3f6" />
+
+<img width="800" height="574" alt="Network reconfig still no success ping from WIN10 to SERVER 2016" src="https://github.com/user-attachments/assets/9dddf94d-dc95-4df5-8647-f4d5ace7768a" />
+<img width="922" height="721" alt="Network reconfig still no success ping from 2016 TO WIN10" src="https://github.com/user-attachments/assets/1a344ee9-0436-45c5-8f20-42b6beece532" />
+
+
+
 
 
 
