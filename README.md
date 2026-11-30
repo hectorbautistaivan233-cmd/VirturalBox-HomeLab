@@ -58,6 +58,12 @@ Attempting to join `DesktopOne` to `ITDigital.org` fails because DesktopOne cann
 ### *Result:*
 <img width="1177" height="591" alt="Successful Domain Join WIN10 TO SERVER2016" src="https://github.com/user-attachments/assets/a084096c-b471-4c31-8076-0f231c480a4e" />
 
+### a. Confirmation of Successful Join on SERVER 2016 AD DS
+
+- **Active Directory Verification:** Below is the confirmation of the successful domain join of `DesktopOne` (`WIN10`) via **Active Directory Users and Computers (ADUC)** on `SERVER 2016` (`ITDigital.org`).
+<img width="1048" height="493" alt="confirmation of domain join from WIN10 to 2016" src="https://github.com/user-attachments/assets/25dfc430-9742-4a5b-9d89-061cd49ef2f1" />
+
+
 
 
 
