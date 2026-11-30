@@ -50,6 +50,16 @@ Attempting to join `DesktopOne` to `ITDigital.org` fails because DesktopOne cann
 <img width="867" height="568" alt="successful ping from WIN10 to SEVER 2016" src="https://github.com/user-attachments/assets/26a43483-8922-48a0-9160-20f0959182b9" />
 
 
+## Phase 3: Domain Joining WIN10 to SERVER 2016 AD DS
+
+* **Domain Join Initiation:** With the network adapter, `Private` profiles, and firewall rules properly configured, I initiated the domain join process from `DesktopOne` (`WIN10`).
+* **DNS Resolution & Authentication:** Pointing `WIN10`'s Preferred DNS to `WIN2016` enabled proper DNS name resolution for `ITDigital.org`, allowing the workstation to locate the Domain Controller and authenticate successfully.
+
+### *Result:*
+<img width="1177" height="591" alt="Successful Domain Join WIN10 TO SERVER2016" src="https://github.com/user-attachments/assets/a084096c-b471-4c31-8076-0f231c480a4e" />
+
+
+
 
 
 
