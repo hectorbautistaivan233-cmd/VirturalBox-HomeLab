@@ -37,5 +37,23 @@ Attempting to join `DesktopOne` to `ITDigital.org` fails because DesktopOne cann
 
 
 
+## Phase 2: Pingable Machine After Network Adapter and Firewall Resolutions
+
+* **VirtualBox Internal Network:** Switched both VMs from the default `NAT` adapter to `Internal Network`, placing them on the same isolated virtual switch for direct communication.
+* **Granular Windows Firewall Rule:** Preserved Windows 10 firewall protections by enabling only `File and Printer Sharing (Echo Request - ICMPv4-In)` via `wf.msc > Inbound Rules`, matching Windows Server 2016's default ICMP behavior.
+* **Private Network Profile:** Changed both VMs from the default `Public` profile to `Private` via `secpol.msc` so they recognize each other as trusted devices on the local network.
+
+### *The Results of the Reconfigurations*
+
+<img width="1559" height="743" alt="WIN10 FIREWALL RE-CONFIG" src="https://github.com/user-attachments/assets/41f95aa8-1855-47c8-a0cf-8e642b314732" />
+<img width="1131" height="777" alt="Successful ping from 2016 TO WIN10" src="https://github.com/user-attachments/assets/67e054e7-eed3-420a-bac1-31e5fe75cb0b" />
+<img width="867" height="568" alt="successful ping from WIN10 to SEVER 2016" src="https://github.com/user-attachments/assets/26a43483-8922-48a0-9160-20f0959182b9" />
+
+
+
+
+
+
+
 
 
