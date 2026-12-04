@@ -1,4 +1,4 @@
-# Active Directory & DNS Troubleshooting Homelab
+# Active Directory Domain Join & Network Troubleshooting Lab
 
 ## Environment Overview
 * **Domain Controller:** Windows Server 2016 (`WIN2016` / `192.168.1.41`)
